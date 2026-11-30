@@ -1,0 +1,43 @@
+export const AB_ICONS = {
+  dash:   '<rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="2" width="5" height="5" rx="1"/><rect x="2" y="9" width="5" height="5" rx="1"/><rect x="9" y="9" width="5" height="5" rx="1"/>',
+  heart:  '<path d="M8 14S2 10 2 6a3 3 0 0 1 6-1 3 3 0 0 1 6 1c0 4-6 8-6 8z"/>',
+  bolt:   '<path d="M9 1 3 9h4l-1 6 6-8H8z"/>',
+  id:     '<circle cx="8" cy="5.5" r="2.6"/><path d="M3 13c0-2.5 2.2-4 5-4s5 1.5 5 4"/>',
+  key:    '<circle cx="6" cy="8" r="3"/><path d="M9 8h5M12 8v2.5"/>',
+  lock:   '<rect x="3.5" y="7" width="9" height="6.5" rx="1"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/>',
+  plug:   '<rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="9" width="5" height="5" rx="1"/><path d="M7 4.5h3.5V8"/>',
+  shield: '<path d="M8 1.6 14 4v4c0 4-6 6.4-6 6.4S2 12 2 8V4z"/>',
+  cog:    '<circle cx="8" cy="8" r="2.2"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6 13 13M13 3l-1.4 1.4M4.4 11.6 3 13"/>',
+  tag:    '<path d="M2 2h6l6 6-6 6-6-6z"/><circle cx="5" cy="5" r="1"/>',
+  schema: '<path d="M8 1.6 14 5v6L8 14.4 2 11V5z"/>',
+  map:    '<path d="M2 4h12v9H2z"/><path d="M2 7h12"/>',
+  share:  '<circle cx="4" cy="8" r="2"/><circle cx="12" cy="4" r="2"/><circle cx="12" cy="12" r="2"/><path d="M6 7l4-2M6 9l4 2"/>',
+  chart:  '<path d="M2 14V2M2 14h12M5 11v-3M8 11V6M11 11V4"/>',
+  ai:     '<circle cx="8" cy="8" r="6"/><path d="M5.5 9.5 8 4l2.5 5.5M6 8h4"/>',
+  robot:  '<rect x="3" y="5" width="10" height="8" rx="1.5"/><path d="M8 5V3"/><circle cx="5.75" cy="9" r=".7" fill="currentColor" stroke="none"/><circle cx="10.25" cy="9" r=".7" fill="currentColor" stroke="none"/>',
+  arrow:  '<path d="M3 8h10M9 4l4 4-4 4"/>',
+  search: '<circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/>',
+  link:   '<path d="M6 10a3 3 0 0 0 4 0l2-2a3 3 0 0 0-4-4M10 6a3 3 0 0 0-4 0L4 8a3 3 0 0 0 4 4"/>',
+  upload: '<path d="M8 11V3M5 6l3-3 3 3M3 13h10"/>',
+  code:   '<path d="M5 4 2 8l3 4M11 4l3 4-3 4"/>',
+  bug:    '<circle cx="8" cy="9" r="3.5"/><path d="M8 5.5V3M4.5 9H2M14 9h-2.5M5.5 6 4 4.5M10.5 6 12 4.5"/>',
+  help:   '<circle cx="8" cy="8" r="6"/><path d="M6.3 6.2a1.8 1.8 0 1 1 2.4 1.7c-.5.2-.7.5-.7 1"/><circle cx="8" cy="11.65" r=".7" fill="currentColor" stroke="none"/>',
+  eye:    '<path d="M1 8s2.6-4.5 7-4.5 7 4.5 7 4.5-2.6 4.5-7 4.5S1 8 1 8z"/><circle cx="8" cy="8" r="2"/>',
+  'eye-off': '<path d="M6.5 6.5a2 2 0 0 0 2.8 2.8"/><path d="M4.2 4.6C2.4 5.7 1 8 1 8s2.6 4.5 7 4.5c1.1 0 2-.2 2.9-.6M11.7 11a8.6 8.6 0 0 0 3.3-3S12.4 3.5 8 3.5c-.6 0-1.1.05-1.6.15"/><path d="M2.5 2.5l11 11"/>',
+  copy:   '<rect x="5.5" y="5.5" width="8" height="8" rx="1.2"/><path d="M2.5 10.5V3a.5.5 0 0 1 .5-.5h7.5"/>',
+  refresh: '<path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9"/><path d="M13.5 2v3.5H10"/>',
+  trash:   '<path d="M2.5 4.5h11"/><path d="M6 4.5V3a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 .5.5v1.5"/><path d="M4 4.5l.6 8a1 1 0 0 0 1 .9h4.8a1 1 0 0 0 1-.9l.6-8"/><path d="M6.8 7v4M9.2 7v4"/>',
+  chevron: '<path d="M4 6.5 8 10.5l4-4"/>',
+  menu:   '<path d="M2 4h12M2 8h12M2 12h12"/>',
+  close:  '<path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/>',
+
+  ok:    { vb: '0 0 20 20', sw: 1.6, p: '<circle cx="10" cy="10" r="8"/><path d="M6 10.5 9 13l5-6"/>' },
+  warn:  { vb: '0 0 20 20', sw: 1.6, p: '<path d="M10 3 18 17H2z"/><path d="M10 8v4"/><circle cx="10" cy="14.75" r=".8" fill="currentColor" stroke="none"/>' },
+  err:   { vb: '0 0 20 20', sw: 1.6, p: '<circle cx="10" cy="10" r="8"/><path d="M10 6v5"/><circle cx="10" cy="13.75" r=".8" fill="currentColor" stroke="none"/>' },
+  info:  { vb: '0 0 20 20', sw: 1.6, p: '<circle cx="10" cy="10" r="7"/><path d="M10 9.4v4.8"/><circle cx="10" cy="6.2" r=".85" fill="currentColor" stroke="none"/>' },
+  check: { vb: '0 0 20 20', sw: 1.6, p: '<path d="M4 10.5 8 14l8-8"/>' },
+}
+
+export function iconEntry(name) {
+  return AB_ICONS[name] || null
+}

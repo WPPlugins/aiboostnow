@@ -1,0 +1,61 @@
+:where(.ab-root) label,
+:where(.ab-root) input,
+:where(.ab-root) select,
+:where(.ab-root) textarea { vertical-align: baseline; }
+:where(.ab-root) select,
+:where(.ab-root) input[type="checkbox"],
+:where(.ab-root) input[type="radio"],
+:where(.ab-root) input[type="file"] { cursor: default; }
+:where(.ab-root) :where(input, textarea) { appearance: auto; }
+:where(.ab-root) input[type="checkbox"],
+:where(.ab-root) input[type="radio"] { display: inline-block; }
+:where(.ab-root) input[type="checkbox"]::before,
+:where(.ab-root) input[type="radio"]::before { content: none; }
+:where(.ab-root) code { margin: 0; }
+:where(.ab-root) input[type="time"]::-webkit-datetime-edit,
+:where(.ab-root) input[type="date"]::-webkit-datetime-edit { padding-block: 0; line-height: inherit; }
+:where(.ab-root) input[type="time"]::-webkit-datetime-edit-fields-wrapper,
+:where(.ab-root) input[type="date"]::-webkit-datetime-edit-fields-wrapper { padding-block: 0; }
+
+.ab-root .ab-spa-shell--sidebar { min-height: 0; }
+
+.ab-root { --ab-z-modal: 100000; --ab-z-toast: 100500; }
+
+@media (min-width: 1025px) {
+  .ab-root { --ab-toast-top: calc(var(--wp-admin--admin-bar--height, 0px) + 1rem); }
+}
+
+@media (max-width: 1024px) {
+  .ab-root { --ab-toast-top: calc(var(--wp-admin--admin-bar--height, 0px) + var(--ab-drawer-bar-height) + .5rem); }
+}
+
+@media (min-width: 1025px) {
+  .ab-root .ab-sidebar {
+    top: calc(var(--wp-admin--admin-bar--height, 0px) + 1.2rem);
+    max-height: calc(100vh - var(--wp-admin--admin-bar--height, 0px) - 1.2rem);
+  }
+}
+
+@media (min-width: 601px) {
+  .ab-root .ab-section__head { top: calc(var(--wp-admin--admin-bar--height, 0px) + 1rem); }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .ab-root .ab-drawer-bar { top: var(--wp-admin--admin-bar--height, 0px); }
+}
+
+@media (max-width: 1024px) {
+  .ab-root .ab-sidebar {
+    top: var(--wp-admin--admin-bar--height, 0px);
+    height: calc(100dvh - var(--wp-admin--admin-bar--height, 0px));
+  }
+}
+
+@media (min-width: 721px) {
+  .ab-root .ab-page > .ab-foot { position: sticky; }
+  .ab-root .ab-page { padding-bottom: 0; }
+}
+
+@media (max-width: 600px) {
+  .ab-root [data-ab-file] .ab-notice { padding-inline: .5rem; gap: .5rem; }
+}
